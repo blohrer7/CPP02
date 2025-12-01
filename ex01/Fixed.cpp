@@ -6,7 +6,7 @@
 /*   By: blohrer <blohrer@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/30 10:15:07 by blohrer           #+#    #+#             */
-/*   Updated: 2025/12/01 09:57:42 by blohrer          ###   ########.fr       */
+/*   Updated: 2025/12/01 21:49:33 by blohrer          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,7 +76,6 @@ int Fixed::toInt( void ) const
 
 std::ostream & operator<<( std::ostream & os, Fixed const & fixed )
 {
-	// Gib die float-Repräsentation aus
 	os << fixed.toFloat();
 	return os;
 }
